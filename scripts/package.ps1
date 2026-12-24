@@ -27,8 +27,8 @@ if (!$WithoutMedia) {
 }
 Add-Type -AssemblyName System.IO.Compression,System.IO.Compression.FileSystem
 $flavor=if ($WithoutMedia) { '-no-media' } else { '-with-video' }
-$zip=Join-Path $dist ('DragonCodexBoot-'+$version+'-win-x64'+$flavor+'.zip')
-if (Test-Path -LiteralPath $zip) { $zip=Join-Path $dist ('DragonCodexBoot-'+$version+'-win-x64'+$flavor+'-'+(Get-Date -Format 'yyyyMMdd-HHmmss')+'.zip') }
+$zip=Join-Path $dist ('GlintCodexBoot-'+$version+'-win-x64'+$flavor+'.zip')
+if (Test-Path -LiteralPath $zip) { $zip=Join-Path $dist ('GlintCodexBoot-'+$version+'-win-x64'+$flavor+'-'+(Get-Date -Format 'yyyyMMdd-HHmmss')+'.zip') }
 # .NET Framework's CreateFromDirectory can write backslash entry names on Windows.
 # Use explicit POSIX entry paths so .NET Framework, newer .NET and other unzip tools agree.
 $archive=[IO.Compression.ZipFile]::Open($zip,[IO.Compression.ZipArchiveMode]::Create)

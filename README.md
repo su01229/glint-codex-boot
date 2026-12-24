@@ -37,7 +37,7 @@ macOS 的淡出会揭示 Codex 当前窗口；它不复刻 Windows 版依靠 DWM
 
 ## 下载版：解压后直接运行
 
-从仓库的 **Releases** 下载 `DragonCodexBoot-版本-win-x64-with-video.zip`，解压到一个长期保留的位置，然后双击 **DragonCodexBoot.exe**。
+从仓库的 **Releases** 下载 `GlintCodexBoot-版本-win-x64-with-video.zip`，解压到一个长期保留的位置，然后双击 **DragonCodexBoot.exe**。
 
 程序包已经包含 `media/startup.mp4` 与匹配这段动画的配置。已安装 Codex 且客户端标识与示例一致时，即可播放动画并接入客户端；标识不一致时参考 [配置说明](docs/CONFIGURATION.md) 更新 `AppLaunch`。
 
