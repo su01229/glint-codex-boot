@@ -1,0 +1,14 @@
+{
+  "DisplayName": "Glint Codex Boot",
+  "Video": "media/startup.mp4",
+  "AppBundleIdentifier": "com.openai.codex",
+  "AppPath": "",
+  "HoldAt": 7.2,
+  "TransitionStart": 8.2,
+  "TransitionEnd": 9.6,
+  "MaxWaitSeconds": 60,
+  "Volume": 1.0,
+  "Fullscreen": true,
+  "PlayerWidth": 1920,
+  "PlayerHeight": 1080
+}
