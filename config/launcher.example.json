@@ -8,9 +8,9 @@
     "ChatGPT",
     "Codex"
   ],
-  "HoldAt": 7.2,
+  "HoldAt": 7.8,
   "TransitionStart": 8.2,
-  "TransitionEnd": 9.6,
+  "TransitionEnd": 9.5,
   "MaxWaitSeconds": 60,
   "Volume": 1,
   "PlayerWidth": 1920,
@@ -19,27 +19,20 @@
   "ScreenFrames": [
     {
       "Time": 8.2,
-      "X": 0.036,
-      "Y": 0.006,
-      "Width": 0.582,
-      "Height": 0.983
+      "X": 0.023,
+      "Y": 0.168,
+      "Width": 0.523,
+      "Height": 0.668
     },
     {
-      "Time": 9.0,
-      "X": 0.016,
-      "Y": 0.02,
-      "Width": 0.698,
-      "Height": 0.974
+      "Time": 8.6,
+      "X": 0.003,
+      "Y": 0.05,
+      "Width": 0.802,
+      "Height": 0.925
     },
     {
-      "Time": 9.3,
-      "X": 0.0,
-      "Y": 0.005,
-      "Width": 0.918,
-      "Height": 0.99
-    },
-    {
-      "Time": 9.6,
+      "Time": 9.5,
       "X": 0,
       "Y": 0,
       "Width": 1,
